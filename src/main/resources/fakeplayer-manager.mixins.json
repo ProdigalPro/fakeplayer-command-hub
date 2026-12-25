@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.fakeplayermanager.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "ServerPlayerOpenMenuMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

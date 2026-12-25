@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "fakeplayer-manager",
+  "version": "${version}",
+  "name": "假人综合管理中枢",
+  "description": "面向 Minecraft 26.2 Carpet 的假人综合管理中枢：共享档案库、拖拽派遣/召回与排序、3D 动作预览、自定义中文快捷指令、在线/离线假人背包与末影箱管理、Tab 血量饱食度显示及聊天消息静默。",
+  "icon": "assets/fakeplayer-manager/icon.png",
+  "authors": [
+    "sunxunshuai"
+  ],
+  "contact": {
+    "homepage": "https://github.com/sunxunshuai/fakeplayer-command-hub",
+    "sources": "https://github.com/sunxunshuai/fakeplayer-command-hub",
+    "issues": "https://github.com/sunxunshuai/fakeplayer-command-hub/issues"
+  },
+  "license": "MIT-NC",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.fakeplayermanager.FakePlayerManagerMod"
+    ],
+    "client": [
+      "com.fakeplayermanager.client.FakePlayerManagerClient"
+    ],
+    "jei_mod_plugin": [
+      "com.fakeplayermanager.client.compat.FpmJeiPlugin"
+    ]
+  },
+  "mixins": [
+    "fakeplayer-manager.mixins.json",
+    {
+      "config": "fakeplayer-manager.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.2 <26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.158.0"
+  },
+  "suggests": {
+    "carpet": "*",
+    "carpet-org-addition": "*",
+    "carpet-tis-addition": "*",
+    "carpet-ams-addition": "*",
+    "quickshulker": "*",
+    "jei": "*"
+  }
+}

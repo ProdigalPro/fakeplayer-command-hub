@@ -1,0 +1,23 @@
+# Gradle & Build outputs
+.gradle/
+build/
+out/
+run/
+
+# IDE & OS metadata
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# Local workspace reference & backup directories
+backup/
+decompiled/
+extracted/
+ref/
+libs/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
